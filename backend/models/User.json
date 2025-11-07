@@ -1,0 +1,8 @@
+{
+  "name": "User",
+  "fields": {
+    "name": "String",
+    "email": "String",
+    "role": "String"
+  }
+}

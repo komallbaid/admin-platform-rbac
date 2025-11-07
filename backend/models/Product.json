@@ -1,0 +1,9 @@
+{
+  "name": "Product",
+  "fields": {
+    "title": "String",
+    "price": "Number",
+    "createdBy": "String"
+  },
+  "ownerField": "createdBy"
+}
