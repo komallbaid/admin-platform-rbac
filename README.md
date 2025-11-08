@@ -115,15 +115,19 @@ DATABASE_URL=postgresql://YOUR_USER:YOUR_PASS@localhost:5432/crud_rbac_platform
 ### Step 4: Install Dependencies
 - In `/backend`:
 
-- npm install
-- npx prisma generate
-- npx prisma migrate dev
-- npm run dev
+```
+npm install
+npx prisma generate
+npx prisma migrate dev
+npm run dev
+```
 
 - In `/admin-frontend`:
 
+```
 npm install
 npm run dev
+```
 
 ### Step 5: Open Frontend
 - Visit `http://localhost:YOUR_FRONTEND_PORT` (usually `localhost:5173` for Vite).
